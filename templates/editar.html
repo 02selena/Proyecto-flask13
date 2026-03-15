@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Editar Usuario</title>
+</head>
+<body>
+
+<h2>Editar Usuario</h2>
+
+<form action="/actualizar" method="POST">
+
+<input type="hidden" name="id" value="{{usuario[0]}}">
+
+Nombre:<br>
+<input type="text" name="nombre" value="{{usuario[1]}}"><br><br>
+
+Email:<br>
+<input type="email" name="mail" value="{{usuario[2]}}"><br><br>
+
+Password:<br>
+<input type="text" name="password" value="{{usuario[3]}}"><br><br>
+
+<button type="submit">Actualizar</button>
+
+</form>
+
+<br>
+
+<a href="/">Volver</a>
+
+</body>
+</html>
